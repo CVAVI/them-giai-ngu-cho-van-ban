@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "docx-employment-contract",
+  "prompt": "Đây là file hợp đồng lao động 'hop_dong_lao_dong.docx' của công ty tôi, nội dung tiếng Việt nhưng có vài cụm tiếng Anh chen vào (ví dụ 'non-disclosure agreement', 'probation period'). Bạn chú thích nghĩa giúp tôi để nhân viên không rành tiếng Anh vẫn hiểu được không?",
+  "assertions": []
+}

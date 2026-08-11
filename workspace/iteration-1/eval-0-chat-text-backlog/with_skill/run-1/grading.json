@@ -1,0 +1,20 @@
+{
+  "expectations": [
+    {
+      "text": "Tất cả 9 từ tiếng Anh (team, review, backlog, fix, bug, performance, release, version, roadmap) đều có chú thích nghĩa tiếng Việt trong ngoặc đơn ngay sau từ đó",
+      "passed": true,
+      "evidence": "Tất cả 9 từ đều được chú thích: team (đội nhóm), review (rà soát), backlog (danh sách công việc tồn đọng), fix (sửa), bug (lỗi), performance (hiệu năng), release (phát hành), version (phiên bản), roadmap (lộ trình)."
+    },
+    {
+      "text": "Câu chữ, thứ tự từ, và cấu trúc câu gốc được giữ nguyên 100%",
+      "passed": true,
+      "evidence": "Bỏ hết phần trong ngoặc thì khớp chính xác với văn bản gốc, không thêm/bớt/đổi thứ tự."
+    },
+    {
+      "text": "Output không chứa lời giải thích/tiêu đề thừa nào ngoài chính văn bản đã chú thích",
+      "passed": true,
+      "evidence": "File output.txt chỉ chứa đúng một đoạn văn bản đã chú thích, không có preamble."
+    }
+  ],
+  "summary": {"passed": 3, "failed": 0, "total": 3, "pass_rate": 1.0}
+}

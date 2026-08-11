@@ -1,0 +1,26 @@
+{
+  "skill_name": "them-giai-ngu-cho-van-ban",
+  "evals": [
+    {
+      "id": 0,
+      "name": "chat-text-backlog",
+      "prompt": "Chú thích giúp tôi nghĩa tiếng Việt cho mấy từ tiếng Anh trong đoạn này: 'Tuần này team mình cần review lại toàn bộ backlog, ưu tiên fix các bug ảnh hưởng đến performance trước khi release version mới. Sếp cũng nhắc phải chuẩn bị sẵn roadmap cho quý sau.'",
+      "expected_output": "Trả lại nguyên văn đoạn gốc, chỉ chèn thêm nghĩa tiếng Việt trong ngoặc đơn ngay sau mỗi từ tiếng Anh (team, review, backlog, fix, bug, performance, release, version, roadmap). Không đổi câu chữ, thứ tự, hay thêm/bớt nội dung khác.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "markdown-marketing-report",
+      "prompt": "Tôi có file báo cáo marketing ở 'bao_cao_marketing.md', nội dung tiếng Việt xen nhiều thuật ngữ tiếng Anh (target audience, conversion rate, call-to-action...). Giúp tôi thêm nghĩa tiếng Việt bên cạnh các từ đó, giữ nguyên định dạng markdown.",
+      "expected_output": "File markdown mới giữ nguyên heading, bullet list, in đậm của bản gốc; các thuật ngữ tiếng Anh (target audience, call-to-action, conversion rate, lead, targeting, brand awareness, double down, retest, creative, performance, customer journey map, funnel, underperforming...) được chèn nghĩa tiếng Việt trong ngoặc ngay sau; tên riêng (Google Ads, Facebook Ads) không bị chú thích.",
+      "files": ["../them-giai-ngu-cho-van-ban-workspace/fixtures/bao_cao_marketing.md"]
+    },
+    {
+      "id": 2,
+      "name": "docx-employment-contract",
+      "prompt": "Đây là file hợp đồng lao động 'hop_dong_lao_dong.docx' của công ty tôi, nội dung tiếng Việt nhưng có vài cụm tiếng Anh chen vào (ví dụ 'non-disclosure agreement', 'probation period'). Bạn chú thích nghĩa giúp tôi để nhân viên không rành tiếng Anh vẫn hiểu được không?",
+      "expected_output": "File .docx mới, các điều khoản/tiêu đề giữ nguyên; các cụm tiếng Anh (probation period, non-disclosure agreement, full-time, work from home, health insurance) được chèn nghĩa tiếng Việt trong ngoặc ngay sau; cấu trúc đoạn/tiêu đề in đậm được giữ nguyên.",
+      "files": ["../them-giai-ngu-cho-van-ban-workspace/fixtures/hop_dong_lao_dong.docx"]
+    }
+  ]
+}

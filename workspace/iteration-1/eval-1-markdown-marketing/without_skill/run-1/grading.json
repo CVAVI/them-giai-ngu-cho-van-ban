@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Giữ nguyên heading (##), danh sách, và các đoạn in đậm (**...**) đúng như file gốc",
+      "passed": true,
+      "evidence": "Heading, list, và **bold** spans khớp với bản gốc."
+    },
+    {
+      "text": "Các thuật ngữ tiếng Anh chính (target audience, call-to-action, conversion rate, lead, targeting, brand awareness, double down, retest, creative, performance, customer journey map, funnel, underperforming) đều có chú thích tiếng Việt",
+      "passed": true,
+      "evidence": "Toàn bộ 13/13 thuật ngữ được chú thích ngay sau."
+    },
+    {
+      "text": "Tên riêng 'Google Ads' và 'Facebook Ads' không bị chú thích thêm",
+      "passed": true,
+      "evidence": "Câu cuối cùng giữ nguyên không có ngoặc chú thích."
+    },
+    {
+      "text": "Không có từ nào trong nội dung gốc bị xóa/đổi/thêm ngoài phần chú thích trong ngoặc",
+      "passed": false,
+      "evidence": "Câu gốc 'đồng thời retest lại toàn bộ creative đang chạy' bị đổi thành 'đồng thời retest (kiểm tra lại) toàn bộ creative đang chạy' — từ 'lại' đứng độc lập trong bản gốc đã bị loại bỏ, chỉ còn nằm trong phần chú thích. Đây là vi phạm nguyên tắc giữ nguyên 100% nội dung gốc."
+    }
+  ],
+  "summary": {"passed": 3, "failed": 1, "total": 4, "pass_rate": 0.75}
+}

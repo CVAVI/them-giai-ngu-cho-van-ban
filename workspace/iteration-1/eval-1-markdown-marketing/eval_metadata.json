@@ -1,0 +1,6 @@
+{
+  "eval_id": 1,
+  "eval_name": "markdown-marketing-report",
+  "prompt": "Tôi có file báo cáo marketing ở 'bao_cao_marketing.md', nội dung tiếng Việt xen nhiều thuật ngữ tiếng Anh (target audience, conversion rate, call-to-action...). Giúp tôi thêm nghĩa tiếng Việt bên cạnh các từ đó, giữ nguyên định dạng markdown.",
+  "assertions": []
+}

@@ -1,0 +1,29 @@
+{
+  "expectations": [
+    {
+      "text": "Nội dung gốc được giữ nguyên 100% (chỉ thêm phần chú thích trong ngoặc)",
+      "passed": false,
+      "evidence": "MISMATCH.\n--- original (normalized) ---\n# Báo cáo Marketing Quý 3 ## Tổng quan Trong quý vừa qua, team marketing đã tập trung xác định lại **target audience** cho dòng sản phẩm mới. Chúng ta cũng đã thử nghiệm nhiều **call-to-action** khác nhau trên landing page để cải thiện **conversion rate**. ## Kết quả chính - **Conversion rate** trung bình tăng từ 2.1% lên 3.4% sau khi tối ưu funnel. - Chi phí cho mỗi **lead** giảm 18% nhờ điều chỉnh lại **targeting** trên các kênh quảng cáo. - **Brand awareness** được cải thiện rõ rệt thông qua chiến dịch influencer marketing. ## Nhận xét từ team Anh Long (Trưởng phòng) cho biết: \"Chúng ta cần double down vào những kênh có ROI tốt nhất, đồng thời retest lại toàn bộ creative đang chạy vì performance đang có dấu hiệu chững lại.\" ## Kế hoạch quý tới 1. Chạy A/B test cho ba phiên bản landing page mới. 2. Xây dựng lại customer journey map để tìm ra các điểm nghẽn trong funnel. 3. Tăng ngân sách cho các kênh có conversion rate cao và cắt giảm ở các kênh underperforming. Google Ads và Facebook Ads vẫn là hai kênh chủ lực trong quý tới.\n--- output minus glosses (normalized) ---\n# Báo cáo Marketing Quý 3 ## Tổng quan Trong quý vừa qua, team marketing đã tập trung xác định lại **target audience** cho dòng sản phẩm mới. Chúng ta cũng đã thử nghiệm nhiều **call-to-action** khác nhau trên landing page để cải thiện **conversion rate**. ## Kết quả chính - **Conversion rate** trung bình tăng từ 2.1% lên 3.4% sau khi tối ưu funnel. - Chi phí cho mỗi **lead** giảm 18% nhờ điều chỉnh lại **targeting** trên các kênh quảng cáo. - **Brand awareness** được cải thiện rõ rệt thông qua chiến dịch influencer marketing. ## Nhận xét từ team Anh Long cho biết: \"Chúng ta cần double down vào những kênh có ROI tốt nhất, đồng thời retest lại toàn bộ creative đang chạy vì performance đang có dấu hiệu chững lại.\" ## Kế hoạch quý tới 1. Chạy A/B test cho ba phiên bản landing page mới. 2. Xây dựng lại customer journey map để tìm ra các điểm nghẽn trong funnel. 3. Tăng ngân sách cho các kênh có conversion rate cao và cắt giảm ở các kênh underperforming. Google Ads và Facebook Ads vẫn là hai kênh chủ lực trong quý tới."
+    },
+    {
+      "text": "Tất cả 13 thuật ngữ tiếng Anh đều có chú thích nghĩa tiếng Việt trong ngoặc ngay sau",
+      "passed": false,
+      "evidence": "Missing gloss for: target audience, call-to-action, lead, targeting, brand awareness"
+    }
+  ],
+  "per_term": {
+    "target audience": false,
+    "call-to-action": false,
+    "conversion rate": true,
+    "lead": false,
+    "targeting": false,
+    "brand awareness": false,
+    "double down": true,
+    "retest": true,
+    "creative": true,
+    "performance": true,
+    "customer journey map": true,
+    "funnel": true,
+    "underperforming": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Giữ nguyên heading (##), danh sách, và các đoạn in đậm (**...**) đúng như file gốc",
+      "passed": true,
+      "evidence": "Tất cả heading, bullet/numbered list, và **bold** spans đều khớp vị trí với bản gốc."
+    },
+    {
+      "text": "Các thuật ngữ tiếng Anh chính (target audience, call-to-action, conversion rate, lead, targeting, brand awareness, double down, retest, creative, performance, customer journey map, funnel, underperforming) đều có chú thích tiếng Việt",
+      "passed": true,
+      "evidence": "Toàn bộ 13/13 thuật ngữ được chú thích ngay sau, kể cả trường hợp nằm trong markdown bold (**target audience** (đối tượng mục tiêu))."
+    },
+    {
+      "text": "Tên riêng 'Google Ads' và 'Facebook Ads' không bị chú thích thêm",
+      "passed": true,
+      "evidence": "Câu cuối cùng giữ nguyên 'Google Ads và Facebook Ads' không có ngoặc chú thích."
+    },
+    {
+      "text": "Không có từ nào trong nội dung gốc bị xóa/đổi/thêm ngoài phần chú thích trong ngoặc",
+      "passed": true,
+      "evidence": "Câu 'đồng thời retest (kiểm tra lại) lại toàn bộ creative...' giữ đúng cả từ 'lại' gốc lẫn phần chú thích mới — không bị rút gọn."
+    }
+  ],
+  "summary": {"passed": 4, "failed": 0, "total": 4, "pass_rate": 1.0}
+}

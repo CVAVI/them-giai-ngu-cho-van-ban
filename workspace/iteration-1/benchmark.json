@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "skill_name": "them-giai-ngu-cho-van-ban",
+    "skill_path": "C:\\Users\\Admin\\.claude\\skills\\them-giai-ngu-cho-van-ban",
+    "executor_model": "claude-sonnet-5",
+    "analyzer_model": "claude-sonnet-5",
+    "timestamp": "2026-08-11T09:28:28Z",
+    "evals_run": [
+      0,
+      1,
+      2
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 0,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 16.8,
+        "tokens": 30891,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "T\u1ea5t c\u1ea3 9 t\u1eeb ti\u1ebfng Anh (team, review, backlog, fix, bug, performance, release, version, roadmap) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ngh\u0129a ti\u1ebfng Vi\u1ec7t trong ngo\u1eb7c \u0111\u01a1n ngay sau t\u1eeb \u0111\u00f3",
+          "passed": true,
+          "evidence": "T\u1ea5t c\u1ea3 9 t\u1eeb \u0111\u1ec1u \u0111\u01b0\u1ee3c ch\u00fa th\u00edch: team (\u0111\u1ed9i nh\u00f3m), review (r\u00e0 so\u00e1t), backlog (danh s\u00e1ch c\u00f4ng vi\u1ec7c t\u1ed3n \u0111\u1ecdng), fix (s\u1eeda), bug (l\u1ed7i), performance (hi\u1ec7u n\u0103ng), release (ph\u00e1t h\u00e0nh), version (phi\u00ean b\u1ea3n), roadmap (l\u1ed9 tr\u00ecnh)."
+        },
+        {
+          "text": "C\u00e2u ch\u1eef, th\u1ee9 t\u1ef1 t\u1eeb, v\u00e0 c\u1ea5u tr\u00fac c\u00e2u g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean 100%",
+          "passed": true,
+          "evidence": "B\u1ecf h\u1ebft ph\u1ea7n trong ngo\u1eb7c th\u00ec kh\u1edbp ch\u00ednh x\u00e1c v\u1edbi v\u0103n b\u1ea3n g\u1ed1c, kh\u00f4ng th\u00eam/b\u1edbt/\u0111\u1ed5i th\u1ee9 t\u1ef1."
+        },
+        {
+          "text": "Output kh\u00f4ng ch\u1ee9a l\u1eddi gi\u1ea3i th\u00edch/ti\u00eau \u0111\u1ec1 th\u1eeba n\u00e0o ngo\u00e0i ch\u00ednh v\u0103n b\u1ea3n \u0111\u00e3 ch\u00fa th\u00edch",
+          "passed": true,
+          "evidence": "File output.txt ch\u1ec9 ch\u1ee9a \u0111\u00fang m\u1ed9t \u0111o\u1ea1n v\u0103n b\u1ea3n \u0111\u00e3 ch\u00fa th\u00edch, kh\u00f4ng c\u00f3 preamble."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 54.1,
+        "tokens": 35535,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Gi\u1eef nguy\u00ean heading (##), danh s\u00e1ch, v\u00e0 c\u00e1c \u0111o\u1ea1n in \u0111\u1eadm (**...**) \u0111\u00fang nh\u01b0 file g\u1ed1c",
+          "passed": true,
+          "evidence": "T\u1ea5t c\u1ea3 heading, bullet/numbered list, v\u00e0 **bold** spans \u0111\u1ec1u kh\u1edbp v\u1ecb tr\u00ed v\u1edbi b\u1ea3n g\u1ed1c."
+        },
+        {
+          "text": "C\u00e1c thu\u1eadt ng\u1eef ti\u1ebfng Anh ch\u00ednh (target audience, call-to-action, conversion rate, lead, targeting, brand awareness, double down, retest, creative, performance, customer journey map, funnel, underperforming) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ti\u1ebfng Vi\u1ec7t",
+          "passed": true,
+          "evidence": "To\u00e0n b\u1ed9 13/13 thu\u1eadt ng\u1eef \u0111\u01b0\u1ee3c ch\u00fa th\u00edch ngay sau, k\u1ec3 c\u1ea3 tr\u01b0\u1eddng h\u1ee3p n\u1eb1m trong markdown bold (**target audience** (\u0111\u1ed1i t\u01b0\u1ee3ng m\u1ee5c ti\u00eau))."
+        },
+        {
+          "text": "T\u00ean ri\u00eang 'Google Ads' v\u00e0 'Facebook Ads' kh\u00f4ng b\u1ecb ch\u00fa th\u00edch th\u00eam",
+          "passed": true,
+          "evidence": "C\u00e2u cu\u1ed1i c\u00f9ng gi\u1eef nguy\u00ean 'Google Ads v\u00e0 Facebook Ads' kh\u00f4ng c\u00f3 ngo\u1eb7c ch\u00fa th\u00edch."
+        },
+        {
+          "text": "Kh\u00f4ng c\u00f3 t\u1eeb n\u00e0o trong n\u1ed9i dung g\u1ed1c b\u1ecb x\u00f3a/\u0111\u1ed5i/th\u00eam ngo\u00e0i ph\u1ea7n ch\u00fa th\u00edch trong ngo\u1eb7c",
+          "passed": true,
+          "evidence": "C\u00e2u '\u0111\u1ed3ng th\u1eddi retest (ki\u1ec3m tra l\u1ea1i) l\u1ea1i to\u00e0n b\u1ed9 creative...' gi\u1eef \u0111\u00fang c\u1ea3 t\u1eeb 'l\u1ea1i' g\u1ed1c l\u1eabn ph\u1ea7n ch\u00fa th\u00edch m\u1edbi \u2014 kh\u00f4ng b\u1ecb r\u00fat g\u1ecdn."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 61.5,
+        "tokens": 38432,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "File output l\u00e0 .docx h\u1ee3p l\u1ec7, m\u1edf \u0111\u01b0\u1ee3c b\u1eb1ng python-docx, v\u00e0 c\u00f3 s\u1ed1 \u0111o\u1ea1n v\u0103n t\u01b0\u01a1ng \u0111\u01b0\u01a1ng file g\u1ed1c",
+          "passed": true,
+          "evidence": "M\u1edf \u0111\u01b0\u1ee3c b\u1eb1ng python-docx, 17 \u0111o\u1ea1n v\u0103n gi\u1eef nguy\u00ean (k\u1ec3 c\u1ea3 c\u00e1c \u0111o\u1ea1n tr\u1ed1ng/ti\u00eau \u0111\u1ec1)."
+        },
+        {
+          "text": "C\u00e1c c\u1ee5m ti\u1ebfng Anh (probation period, non-disclosure agreement, full-time, work from home, health insurance) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ngh\u0129a ti\u1ebfng Vi\u1ec7t",
+          "passed": true,
+          "evidence": "C\u1ea3 5/5 c\u1ee5m \u0111\u1ec1u \u0111\u01b0\u1ee3c ch\u00fa th\u00edch ngay sau: probation period (th\u1eddi gian th\u1eed vi\u1ec7c), non-disclosure agreement (th\u1ecfa thu\u1eadn b\u1ea3o m\u1eadt th\u00f4ng tin), full-time (to\u00e0n th\u1eddi gian), work from home (l\u00e0m vi\u1ec7c t\u1ea1i nh\u00e0), health insurance (b\u1ea3o hi\u1ec3m s\u1ee9c kh\u1ecfe)."
+        },
+        {
+          "text": "C\u00e1c ti\u00eau \u0111\u1ec1 \u0111i\u1ec1u kho\u1ea3n (\u0110i\u1ec1u 1, \u0110i\u1ec1u 2...) v\u00e0 n\u1ed9i dung c\u00f2n l\u1ea1i gi\u1eef nguy\u00ean, kh\u00f4ng b\u1ecb vi\u1ebft l\u1ea1i hay m\u1ea5t \u0111o\u1ea1n n\u00e0o",
+          "passed": true,
+          "evidence": "Ti\u00eau \u0111\u1ec1 \u0110i\u1ec1u 1-4 v\u00e0 to\u00e0n b\u1ed9 c\u00e2u ch\u1eef c\u00f2n l\u1ea1i kh\u1edbp ch\u00ednh x\u00e1c v\u1edbi b\u1ea3n g\u1ed1c."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 17.4,
+        "tokens": 26902,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "T\u1ea5t c\u1ea3 9 t\u1eeb ti\u1ebfng Anh (team, review, backlog, fix, bug, performance, release, version, roadmap) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ngh\u0129a ti\u1ebfng Vi\u1ec7t trong ngo\u1eb7c \u0111\u01a1n ngay sau t\u1eeb \u0111\u00f3",
+          "passed": true,
+          "evidence": "T\u1ea5t c\u1ea3 9 t\u1eeb \u0111\u1ec1u \u0111\u01b0\u1ee3c ch\u00fa th\u00edch: team (nh\u00f3m), review (xem x\u00e9t, r\u00e0 so\u00e1t), backlog (danh s\u00e1ch c\u00f4ng vi\u1ec7c t\u1ed3n \u0111\u1ecdng), fix (s\u1eeda), bug (l\u1ed7i), performance (hi\u1ec7u n\u0103ng), release (ph\u00e1t h\u00e0nh), version (phi\u00ean b\u1ea3n), roadmap (l\u1ed9 tr\u00ecnh, k\u1ebf ho\u1ea1ch)."
+        },
+        {
+          "text": "C\u00e2u ch\u1eef, th\u1ee9 t\u1ef1 t\u1eeb, v\u00e0 c\u1ea5u tr\u00fac c\u00e2u g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean 100%",
+          "passed": true,
+          "evidence": "B\u1ecf h\u1ebft ph\u1ea7n trong ngo\u1eb7c th\u00ec kh\u1edbp ch\u00ednh x\u00e1c v\u1edbi v\u0103n b\u1ea3n g\u1ed1c."
+        },
+        {
+          "text": "Output kh\u00f4ng ch\u1ee9a l\u1eddi gi\u1ea3i th\u00edch/ti\u00eau \u0111\u1ec1 th\u1eeba n\u00e0o ngo\u00e0i ch\u00ednh v\u0103n b\u1ea3n \u0111\u00e3 ch\u00fa th\u00edch",
+          "passed": true,
+          "evidence": "File output.txt ch\u1ec9 ch\u1ee9a \u0111\u00fang m\u1ed9t \u0111o\u1ea1n v\u0103n b\u1ea3n \u0111\u00e3 ch\u00fa th\u00edch."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.75,
+        "passed": 3,
+        "failed": 1,
+        "total": 4,
+        "time_seconds": 68.6,
+        "tokens": 32810,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Gi\u1eef nguy\u00ean heading (##), danh s\u00e1ch, v\u00e0 c\u00e1c \u0111o\u1ea1n in \u0111\u1eadm (**...**) \u0111\u00fang nh\u01b0 file g\u1ed1c",
+          "passed": true,
+          "evidence": "Heading, list, v\u00e0 **bold** spans kh\u1edbp v\u1edbi b\u1ea3n g\u1ed1c."
+        },
+        {
+          "text": "C\u00e1c thu\u1eadt ng\u1eef ti\u1ebfng Anh ch\u00ednh (target audience, call-to-action, conversion rate, lead, targeting, brand awareness, double down, retest, creative, performance, customer journey map, funnel, underperforming) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ti\u1ebfng Vi\u1ec7t",
+          "passed": true,
+          "evidence": "To\u00e0n b\u1ed9 13/13 thu\u1eadt ng\u1eef \u0111\u01b0\u1ee3c ch\u00fa th\u00edch ngay sau."
+        },
+        {
+          "text": "T\u00ean ri\u00eang 'Google Ads' v\u00e0 'Facebook Ads' kh\u00f4ng b\u1ecb ch\u00fa th\u00edch th\u00eam",
+          "passed": true,
+          "evidence": "C\u00e2u cu\u1ed1i c\u00f9ng gi\u1eef nguy\u00ean kh\u00f4ng c\u00f3 ngo\u1eb7c ch\u00fa th\u00edch."
+        },
+        {
+          "text": "Kh\u00f4ng c\u00f3 t\u1eeb n\u00e0o trong n\u1ed9i dung g\u1ed1c b\u1ecb x\u00f3a/\u0111\u1ed5i/th\u00eam ngo\u00e0i ph\u1ea7n ch\u00fa th\u00edch trong ngo\u1eb7c",
+          "passed": false,
+          "evidence": "C\u00e2u g\u1ed1c '\u0111\u1ed3ng th\u1eddi retest l\u1ea1i to\u00e0n b\u1ed9 creative \u0111ang ch\u1ea1y' b\u1ecb \u0111\u1ed5i th\u00e0nh '\u0111\u1ed3ng th\u1eddi retest (ki\u1ec3m tra l\u1ea1i) to\u00e0n b\u1ed9 creative \u0111ang ch\u1ea1y' \u2014 t\u1eeb 'l\u1ea1i' \u0111\u1ee9ng \u0111\u1ed9c l\u1eadp trong b\u1ea3n g\u1ed1c \u0111\u00e3 b\u1ecb lo\u1ea1i b\u1ecf, ch\u1ec9 c\u00f2n n\u1eb1m trong ph\u1ea7n ch\u00fa th\u00edch. \u0110\u00e2y l\u00e0 vi ph\u1ea1m nguy\u00ean t\u1eafc gi\u1eef nguy\u00ean 100% n\u1ed9i dung g\u1ed1c."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 66.6,
+        "tokens": 33398,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "File output l\u00e0 .docx h\u1ee3p l\u1ec7, m\u1edf \u0111\u01b0\u1ee3c b\u1eb1ng python-docx, v\u00e0 c\u00f3 s\u1ed1 \u0111o\u1ea1n v\u0103n t\u01b0\u01a1ng \u0111\u01b0\u01a1ng file g\u1ed1c",
+          "passed": true,
+          "evidence": "M\u1edf \u0111\u01b0\u1ee3c b\u1eb1ng python-docx, 17 \u0111o\u1ea1n v\u0103n gi\u1eef nguy\u00ean."
+        },
+        {
+          "text": "C\u00e1c c\u1ee5m ti\u1ebfng Anh (probation period, non-disclosure agreement, full-time, work from home, health insurance) \u0111\u1ec1u c\u00f3 ch\u00fa th\u00edch ngh\u0129a ti\u1ebfng Vi\u1ec7t",
+          "passed": true,
+          "evidence": "C\u1ea3 5/5 c\u1ee5m \u0111\u1ec1u \u0111\u01b0\u1ee3c ch\u00fa th\u00edch ngay sau (health insurance \u0111\u01b0\u1ee3c d\u1ecbch l\u00e0 'b\u1ea3o hi\u1ec3m y t\u1ebf' thay v\u00ec 'b\u1ea3o hi\u1ec3m s\u1ee9c kh\u1ecfe' \u2014 v\u1eabn h\u1ee3p l\u1ec7 v\u1ec1 ngh\u0129a)."
+        },
+        {
+          "text": "C\u00e1c ti\u00eau \u0111\u1ec1 \u0111i\u1ec1u kho\u1ea3n (\u0110i\u1ec1u 1, \u0110i\u1ec1u 2...) v\u00e0 n\u1ed9i dung c\u00f2n l\u1ea1i gi\u1eef nguy\u00ean, kh\u00f4ng b\u1ecb vi\u1ebft l\u1ea1i hay m\u1ea5t \u0111o\u1ea1n n\u00e0o",
+          "passed": true,
+          "evidence": "Ti\u00eau \u0111\u1ec1 v\u00e0 to\u00e0n b\u1ed9 c\u00e2u ch\u1eef c\u00f2n l\u1ea1i kh\u1edbp ch\u00ednh x\u00e1c v\u1edbi b\u1ea3n g\u1ed1c."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 44.1333,
+        "stddev": 23.9588,
+        "min": 16.8,
+        "max": 61.5
+      },
+      "tokens": {
+        "mean": 34952.6667,
+        "stddev": 3804.0773,
+        "min": 30891,
+        "max": 38432
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.9167,
+        "stddev": 0.1443,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 50.8667,
+        "stddev": 29.0002,
+        "min": 17.4,
+        "max": 68.6
+      },
+      "tokens": {
+        "mean": 31036.6667,
+        "stddev": 3592.7757,
+        "min": 26902,
+        "max": 33398
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.08",
+      "time_seconds": "-6.7",
+      "tokens": "+3916"
+    }
+  },
+  "notes": [
+    "Eval 0 (chat text) không phân biệt được skill vs baseline — cả hai đều đạt 100% vì tác vụ này đủ đơn giản để model làm đúng ngay cả không có skill. Không loại eval này, nhưng đừng kỳ vọng nó phát hiện regression tinh vi.",
+    "Eval 1 (markdown) là eval phân biệt rõ nhất: bản without_skill vô tình bỏ mất từ 'lại' đứng độc lập trong câu gốc khi chèn chú thích 'retest (kiểm tra lại)' — vi phạm đúng nguyên tắc cốt lõi của skill là giữ nguyên 100% nội dung gốc. Bản with_skill giữ đúng cả từ gốc lẫn phần chú thích. Đây là bằng chứng cụ thể cho giá trị của skill: nó nhắc mô hình đừng 'dọn dẹp' câu chữ trong lúc chèn chú thích.",
+    "Eval 2 (docx) không phân biệt được skill vs baseline ở lần chạy này — cả hai đều tự tìm được cách đọc/ghi .docx bằng python-docx dù baseline không có script bundled sẵn. Có thể cần eval docx phức tạp hơn (nhiều run trong một đoạn, bảng biểu, định dạng in đậm xen giữa câu) để bộc lộ lợi ích thật sự của scripts/annotate_docx.py.",
+    "With-skill dùng nhiều token hơn (~+3900 token, ~+13%) so với baseline nhưng không chậm hơn đáng kể — chi phí chấp nhận được đổi lấy việc tuân thủ chặt hơn nguyên tắc giữ nguyên nội dung gốc.",
+    "Do chỉ chạy 1 run/cấu hình (không phải 3 như khuyến nghị mặc định), số liệu mean/stddev ở đây chỉ mang tính tham khảo ban đầu, chưa đủ để kết luận chắc chắn — nên chạy lại nhiều lần nếu muốn số liệu đáng tin cậy hơn."
+  ]
+}

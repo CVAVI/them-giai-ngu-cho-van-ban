@@ -1,0 +1,1 @@
+Tuần này team mình cần review lại toàn bộ backlog, ưu tiên fix các bug ảnh hưởng đến performance trước khi release version mới. Sếp cũng nhắc phải chuẩn bị sẵn roadmap cho quý sau.

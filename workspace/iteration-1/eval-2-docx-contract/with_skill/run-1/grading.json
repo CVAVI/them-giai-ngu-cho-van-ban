@@ -1,0 +1,20 @@
+{
+  "expectations": [
+    {
+      "text": "File output là .docx hợp lệ, mở được bằng python-docx, và có số đoạn văn tương đương file gốc",
+      "passed": true,
+      "evidence": "Mở được bằng python-docx, 17 đoạn văn giữ nguyên (kể cả các đoạn trống/tiêu đề)."
+    },
+    {
+      "text": "Các cụm tiếng Anh (probation period, non-disclosure agreement, full-time, work from home, health insurance) đều có chú thích nghĩa tiếng Việt",
+      "passed": true,
+      "evidence": "Cả 5/5 cụm đều được chú thích ngay sau: probation period (thời gian thử việc), non-disclosure agreement (thỏa thuận bảo mật thông tin), full-time (toàn thời gian), work from home (làm việc tại nhà), health insurance (bảo hiểm sức khỏe)."
+    },
+    {
+      "text": "Các tiêu đề điều khoản (Điều 1, Điều 2...) và nội dung còn lại giữ nguyên, không bị viết lại hay mất đoạn nào",
+      "passed": true,
+      "evidence": "Tiêu đề Điều 1-4 và toàn bộ câu chữ còn lại khớp chính xác với bản gốc."
+    }
+  ],
+  "summary": {"passed": 3, "failed": 0, "total": 3, "pass_rate": 1.0}
+}

@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Nội dung gốc được giữ nguyên 100% (chỉ thêm phần chú thích trong ngoặc)",
+      "passed": true,
+      "evidence": "OK: output minus all (...) groups matches original exactly."
+    },
+    {
+      "text": "Tất cả 9 thuật ngữ tiếng Anh đều có chú thích nghĩa tiếng Việt trong ngoặc ngay sau",
+      "passed": true,
+      "evidence": "All terms glossed."
+    }
+  ],
+  "per_term": {
+    "team": true,
+    "review": true,
+    "backlog": true,
+    "fix": true,
+    "bug": true,
+    "performance": true,
+    "release": true,
+    "version": true,
+    "roadmap": true
+  }
+}

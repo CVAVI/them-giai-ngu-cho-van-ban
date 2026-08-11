@@ -1,0 +1,1 @@
+Tuần này team (đội nhóm) mình cần review (rà soát) lại toàn bộ backlog (danh sách công việc tồn đọng), ưu tiên fix (sửa) các bug (lỗi) ảnh hưởng đến performance (hiệu năng) trước khi release (phát hành) version (phiên bản) mới. Sếp cũng nhắc phải chuẩn bị sẵn roadmap (lộ trình) cho quý sau.
